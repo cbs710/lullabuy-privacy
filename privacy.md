@@ -4,13 +4,14 @@ title: Lullabuy Privacy Policy
 
 # Privacy policy – Lullabuy
 
-Last updated: 19.12.2026
+Last updated: 20.12.2026
 
 ## The short version
 
 - What you enter in Lullabuy stays **on your phone**. The one exception is an item you choose to share for votes: its name and card (an image showing the name, why you want it, your cheaper alternative and the time left, plus the price and photo if you leave them on) go to our vote server so friends can vote, and are deleted there when you decide, or after 30 days at the latest.
 - There is **no account**, **no advertising**, **no analytics**, **no crash reporting** and **no tracking**.
 - The app uses two online services: our **vote server**, only when you share a vote link, and **RevenueCat**, which handles in-app purchases (Lullabuy Pro).
+- If device backups are on (iCloud, Google backup), your phone may include the app's data in **your own backups**. We have no access to them.
 - You can **export** or **delete** all your data at any time in _Settings → Your data_.
 
 ## 1. Who is responsible
@@ -31,7 +32,7 @@ Lullabuy works offline. What you enter is saved in a database inside the app, on
 
 - **Items you are waiting on**: name, price and currency, why you want it, a cheaper alternative, category, a link if you add one, the waiting period and its dates, and your final decision (bought, skipped, waited longer) with an optional note.
 - **Your answers**: gut-check votes, reflection answers, and the "do you regret it?" check.
-- **Friends' votes**: the name or nickname you type for a friend, their approve/reject vote and reason. Votes you note yourself stay on your phone. Votes friends cast through a vote link are copied from the vote server to your phone (see section 4).
+- **Friends' votes**: their approve/disapprove vote, and the name and reason they chose to give, if any. Friends vote through a vote link; their votes are copied from the vote server to your phone (see section 4). Votes noted in earlier versions of the app stay on your phone.
 - **Photos you choose** for an item. The app copies the photo into its own folder; it does not read the rest of your photo library.
 - **Settings**: language, currency, theme, waiting-period thresholds, reminders, app lock, an optional hourly income (to show prices as hours of work), and a saved copy of your Pro status so Pro works offline.
 - **Vote links you created**: the link and its secret key (see section 4).
@@ -59,7 +60,7 @@ Lullabuy Pro is sold through the App Store and Google Play. To check and restore
 - **purchase receipts and transaction information** from the App Store or Google Play (products bought, prices, dates, renewals, cancellations and refunds);
 - **device and app information** needed to process the request: operating system and version, app version, language and store country, and your IP address, which every internet connection uses.
 
-The app does not ask RevenueCat to collect device or advertising identifiers, and does not send your name, your email, or anything you entered in the app.
+On iPhone, RevenueCat also receives the identifier for vendors (IDFV), a random ID that iOS gives each app maker for your device and that changes if you remove all of our apps. The app does not ask RevenueCat to collect advertising identifiers or other device identifiers, and does not send your name, your email, or anything you entered in the app.
 
 **Legal basis.** Art. 6(1)(b) GDPR: this processing is necessary to sell you Pro and provide it (performance of a contract). Where you have not bought anything, the status check is based on our legitimate interest (Art. 6(1)(f) GDPR) in recognising purchases you have made, for example on another device.
 
@@ -73,7 +74,7 @@ When you tap _Share vote link_ on an item, the app creates a voting page for it 
 
 **What the app sends:** the item's name, your app language, and the card image as you see it. The card shows the item's name, why you want it, your cheaper alternative if you entered one, and the time left; the price and photo appear only if you leave those switches on. The app does not send the category, the link, your gut checks, other items, or anything that identifies you. The server gives the app a random secret key for the link, which stays on your phone; only that key can read names and explanations or delete the page.
 
-**What friends who open the link enter:** an approve or reject vote and, only if they want, a name and an explanation. Anyone who has the link can see the item's name, the card and the number of votes on each side, and apps that show link previews display the card too; names and explanations are shown only to you, in the app. So that a friend can change their vote instead of voting twice, the page stores a random identifier in a cookie in their browser for 31 days. This cookie is needed for the page to work and is not used for tracking; the server keeps only a one-way hash of it.
+**What friends who open the link enter:** an approve or disapprove vote and, only if they want, a name and an explanation. Anyone who has the link can see the item's name, the card and the number of votes on each side, and apps that show link previews display the card too; names and explanations are shown only to you, in the app. So that a friend can change their vote instead of voting twice, the page stores a random identifier in a cookie in their browser for 31 days. This cookie is needed for the page to work and is not used for tracking; the server keeps only a one-way hash of it.
 
 **Server logs.** Like any website, Cloudflare processes the IP address and browser details of each visit to deliver the page and protect it against abuse. We have not turned on Cloudflare's request logs (Workers Logs or Logpush), the vote server does not store IP addresses, and we use no analytics.
 
@@ -126,6 +127,11 @@ Your data is protected by your phone's own security (screen lock and the operati
 ## 11. Children
 
 Lullabuy is a general-audience app and does not knowingly collect data from children. In-app purchases are subject to the parental controls of the App Store and Google Play.
+
+## 12. Changes
+
+If we change how the app handles data, we will update this policy and the date at the top. If a change affects what leaves your phone, we will also say so in the app's release notes.
+
 
 ## 12. Changes
 
