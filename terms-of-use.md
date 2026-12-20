@@ -34,7 +34,7 @@ The free version includes the full waiting flow for up to 3 items waiting at onc
 
 ## 5. Your data and backups
 
-Your data is stored only on your phone, apart from what you share through a vote link. We cannot access, recover or restore it. If you lose or reset your phone or uninstall the app without a backup, your data is lost. Use _Settings → Your data → Export my data_ to keep a copy.
+Your data is stored only on your phone, apart from what you share through a vote link. We cannot access, recover or restore it. If device backups are on, your phone may include the app's data in your own iCloud or Google backup, under Apple's or Google's terms. If you lose or reset your phone or uninstall the app without such a backup, your data is lost. Use _Settings → Your data → Export my data_ to keep a copy.
 
 You are responsible for what you enter and share. Only send vote links to people who are happy to receive them. Friends who vote decide themselves whether to add their name or a reason.
 
@@ -65,3 +65,4 @@ We are not obliged and not willing to take part in dispute resolution proceeding
 ## 11. Contact
 
 Xiaoran Yu · wc26.supportdesk@gmail.com
+
