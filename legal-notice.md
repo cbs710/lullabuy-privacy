@@ -27,4 +27,4 @@ We are not obliged and not willing to take part in dispute resolution proceeding
 
 ## Privacy
 
-See our [privacy policy](../privacy/).
+See our [privacy policy](privacy).
