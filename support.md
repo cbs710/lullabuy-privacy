@@ -3,7 +3,7 @@ title: Lullabuy Support
 ---
 # Lullabuy Support
 
-Questions or problems? Email wc26.supportdesk@gmail.com. We reply within 2 days.
+Questions or problems? Email support@getlullabuy.com. We reply within 2 days.
 
 ## How do I restore Pro on a new phone?
 Open Settings in the app and tap **Restore purchases**.

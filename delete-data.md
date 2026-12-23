@@ -21,7 +21,7 @@ To delete a single item and its vote link, delete that item in the app.
 The app cannot delete the purchase records kept by RevenueCat, the service that checks Lullabuy Pro purchases for us. To have them deleted:
 
 1. If you have a Pro subscription, cancel it first in Google Play or the App Store. Deleting data does not cancel it.
-2. Email [wc26.supportdesk@gmail.com](mailto:wc26.supportdesk@gmail.com?subject=Delete%20my%20Lullabuy%20data) with the subject "Delete my Lullabuy data".
+2. Email [support@getlullabuy.com](mailto:support@getlullabuy.com?subject=Delete%20my%20Lullabuy%20data) with the subject "Delete my Lullabuy data".
 3. Include the order number from your Google Play or App Store receipt. On Google Play it starts with "GPA.". We don't know who you are, so we need it to find your record.
 
 We reply within one month. If you keep using the app afterwards, it connects to RevenueCat again and a new anonymous record is created.
