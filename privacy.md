@@ -4,7 +4,7 @@ title: Lullabuy Privacy Policy
 
 # Privacy policy – Lullabuy
 
-Last updated: 20.12.2026
+Last updated: 23.12.2026
 
 ## The short version
 
@@ -22,7 +22,7 @@ Xiaoran Yu
 Kreuzstrasse 40
 8008 Zurich
 Switzerland
-Email: wc26.supportdesk@gmail.com
+Email: support@getlullabuy.com
 
 Write to this address for any question about your data or to exercise your rights. We have not appointed a data protection officer because we are not required to (Art. 37 GDPR): we do not monitor people on a large scale or process special categories of data.
 
@@ -84,7 +84,7 @@ When you tap _Share vote link_ on an item, the app creates a voting page for it 
 
 **Transfer outside the EU.** Cloudflare may process data in the United States, for example to deliver the page. It acts as our processor under its data processing addendum. Transfers rely on Cloudflare's certification under the EU–US Data Privacy Framework, and on the EU Standard Contractual Clauses in that addendum if the certification no longer applies. Cloudflare's privacy policy: <https://www.cloudflare.com/privacypolicy/>.
 
-Friends who voted can ask us at wc26.supportdesk@gmail.com to delete their vote; please include the link.
+Friends who voted can ask us at support@getlullabuy.com to delete their vote; please include the link.
 
 ## 5. No tracking
 
@@ -114,7 +114,7 @@ Under the GDPR and the Swiss Federal Act on Data Protection (FADP) you have the 
 - **restrict** processing (Art. 18);
 - **object** to processing based on legitimate interests (Art. 21).
 
-For data on your phone, you can do all of this yourself in the app: view and edit items, export, and delete. For data held by RevenueCat, email us at wc26.supportdesk@gmail.com. Because we don't know who you are, please include the order or transaction number from your App Store or Google Play receipt (for Google Play it starts with "GPA."), so we can find the right record. We reply within one month.
+For data on your phone, you can do all of this yourself in the app: view and edit items, export, and delete. For data held by RevenueCat, email us at support@getlullabuy.com. Because we don't know who you are, please include the order or transaction number from your App Store or Google Play receipt (for Google Play it starts with "GPA."), so we can find the right record. We reply within one month.
 
 ## 9. Right to complain
 

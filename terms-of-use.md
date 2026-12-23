@@ -4,11 +4,11 @@ title: Terms of use
 
 # Terms of use – Lullabuy
 
-Last updated: 20.12.2026
+Last updated: 23.12.2026
 
 ## 1. Who we are
 
-Lullabuy is offered by Xiaoran Yu, Kreuzstrasse 40, 8008 Zurich, Switzerland, wc26.supportdesk@gmail.com ("we"). These terms apply to your use of the Lullabuy app. Our [privacy policy](privacy) explains how data is handled.
+Lullabuy is offered by Xiaoran Yu, Kreuzstrasse 40, 8008 Zurich, Switzerland, support@getlullabuy.com ("we"). These terms apply to your use of the Lullabuy app. Our [privacy policy](privacy) explains how data is handled.
 
 ## 2. What Lullabuy is
 
@@ -64,5 +64,5 @@ We are not obliged and not willing to take part in dispute resolution proceeding
 
 ## 11. Contact
 
-Xiaoran Yu · wc26.supportdesk@gmail.com
+Xiaoran Yu · support@getlullabuy.com
 

@@ -11,7 +11,7 @@ Kreuzstrasse 40
 8008 Zurich
 Switzerland
 
-Email: wc26.supportdesk@gmail.com
+Email: support@getlullabuy.com
 
 ## Responsible for content
 
